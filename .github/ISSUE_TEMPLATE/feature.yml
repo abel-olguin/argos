@@ -1,0 +1,14 @@
+name: Sugerir una mejora
+description: Una función o cambio que te gustaría ver en Argos.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: ¿Qué necesitas resolver?
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: ¿Cómo te imaginas la solución?

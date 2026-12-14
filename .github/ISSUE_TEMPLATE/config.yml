@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Reportar una vulnerabilidad
+    url: https://argos.neolisgroup.com/seguridad#divulgacion
+    about: No publiques vulnerabilidades en issues; usa la divulgación responsable.
+  - name: Soporte de cuenta o facturación
+    url: https://argos.neolisgroup.com/soporte
+    about: Dudas sobre tu cuenta, planes o pagos.

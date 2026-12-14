@@ -1,0 +1,33 @@
+name: Problema con la app de escritorio
+description: Algo no funciona al instalar o usar Argos en Windows, macOS o Linux.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: "Nunca incluyas contraseñas, llaves privadas ni datos de tu bóveda."
+  - type: input
+    id: version
+    attributes:
+      label: Versión de Argos
+      placeholder: "0.1.1"
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: Sistema operativo
+      options: [Windows, macOS, Linux (AppImage), Linux (.deb)]
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: ¿Qué pasó?
+      description: Qué esperabas y qué ocurrió en su lugar.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Pasos para reproducirlo
+      placeholder: "1. Abrir un servidor\n2. Pulsar Abrir terminal\n3. ..."
