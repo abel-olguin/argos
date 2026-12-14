@@ -13,9 +13,16 @@ Guarda contraseñas, códigos 2FA, llaves SSH y servidores en una bóveda cifrad
 Conéctate a tus servidores con un clic, sin copiar credenciales. Para personas y equipos.
 
 [![Última versión](https://img.shields.io/github/v/release/abel-olguin/argos?label=versi%C3%B3n&color=1F3A5F)](https://github.com/abel-olguin/argos/releases/latest)
+[![Fecha de publicación](https://img.shields.io/github/release-date/abel-olguin/argos?label=publicada&color=1F3A5F)](https://github.com/abel-olguin/argos/releases/latest)
 [![Descargas](https://img.shields.io/github/downloads/abel-olguin/argos/total?label=descargas&color=005F98)](https://github.com/abel-olguin/argos/releases)
+[![Tests](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fabel-olguin%2Fargos%2Fbadges%2Ftests.json)](#soporte-y-seguridad)
+[![Servicio](https://img.shields.io/website?url=https%3A%2F%2Fargos.neolisgroup.com%2Fapi%2Fhealth&label=servicio&up_message=en%20l%C3%ADnea&down_message=ca%C3%ADdo)](https://argos.neolisgroup.com)
+<br>
 [![Plataformas](https://img.shields.io/badge/plataformas-Windows%20%7C%20macOS%20%7C%20Linux-3D9BDB)](#descargar)
 [![Cifrado](https://img.shields.io/badge/cifrado-AES--256--GCM%20%2B%20Argon2id-2B3745)](https://argos.neolisgroup.com/seguridad)
+[![Zero-knowledge](https://img.shields.io/badge/zero--knowledge-s%C3%AD-2B3745)](#cómo-funciona-el-cifrado)
+[![Hecho con Tauri](https://img.shields.io/badge/Tauri-2-24C8DB?logo=tauri&logoColor=white)](https://tauri.app)
+[![Hecho con Rust](https://img.shields.io/badge/Rust-SSH%20nativo-B7410E?logo=rust&logoColor=white)](https://www.rust-lang.org)
 
 **[Descargar](#descargar)** · **[Abrir en el navegador](https://argos.neolisgroup.com/app)** · **[Sitio web](https://argos.neolisgroup.com)** · **[Precios](https://argos.neolisgroup.com/precios)** · **[Seguridad](https://argos.neolisgroup.com/seguridad)**
 
