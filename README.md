@@ -66,8 +66,8 @@ Este repositorio publica los **instaladores oficiales de la app de escritorio** 
 
 ### VPN
 - Guarda perfiles **OpenVPN**, **WireGuard**, **Cisco AnyConnect / Secure Client** y **FortiClient** cifrados en la bóveda y compártelos con tu equipo.
-- **Conectar con un clic** desde la app de escritorio: Argos entrega el perfil y las credenciales al cliente oficial que ya tienes instalado.
-- AnyConnect conecta completo; en Linux también OpenVPN y WireGuard vía NetworkManager. En los demás casos Argos abre el cliente y copia la contraseña con borrado automático.
+- **WireGuard directo en Argos**: la app crea el túnel por sí misma, sin instalar nada más (driver oficial wireguard-nt en Windows). Pide permiso de administrador al conectar y el túnel se cierra solo si Argos se cierra.
+- **O con tu cliente instalado**: Argos entrega el perfil y las credenciales al cliente oficial. AnyConnect conecta completo; en Linux también OpenVPN y WireGuard vía NetworkManager. En los demás casos abre el cliente y copia la contraseña con borrado automático.
 
 ### Trabajo en equipo
 - **Colecciones compartidas** con roles: solo autocompletar, ver, editar y administrar.
@@ -84,7 +84,7 @@ Este repositorio publica los **instaladores oficiales de la app de escritorio** 
 - Nube de Neolis o **instalación en tus propios servidores**.
 
 ### Próximamente
-- Conexión VPN directa desde Argos, sin cliente externo.
+- Conexión directa para AnyConnect, FortiGate, GlobalProtect y OpenVPN, sin cliente externo.
 - Agente SSH con aprobación por uso.
 - Desbloqueo con biometría del sistema y actualización automática.
 
