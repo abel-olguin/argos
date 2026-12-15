@@ -12,8 +12,8 @@
 Guarda contraseñas, códigos 2FA, llaves SSH y servidores en una bóveda cifrada de extremo a extremo.<br>
 Conéctate a tus servidores con un clic, sin copiar credenciales. Para personas y equipos.
 
-[![Última versión](https://img.shields.io/github/v/release/abel-olguin/argos?label=versi%C3%B3n&color=1F3A5F)](https://github.com/abel-olguin/argos/releases/latest)
-[![Fecha de publicación](https://img.shields.io/github/release-date/abel-olguin/argos?label=publicada&color=1F3A5F)](https://github.com/abel-olguin/argos/releases/latest)
+[![Última versión](https://img.shields.io/github/v/release/abel-olguin/argos?filter=v*&label=versi%C3%B3n&color=1F3A5F)](https://github.com/abel-olguin/argos/releases/latest)
+[![Fecha de publicación](https://img.shields.io/github/release-date/abel-olguin/argos?filter=v*&label=publicada&color=1F3A5F)](https://github.com/abel-olguin/argos/releases/latest)
 [![Descargas](https://img.shields.io/github/downloads/abel-olguin/argos/total?label=descargas&color=005F98)](https://github.com/abel-olguin/argos/releases)
 [![Tests](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fabel-olguin%2Fargos%2Fbadges%2Ftests.json)](#soporte-y-seguridad)
 [![Servicio](https://img.shields.io/website?url=https%3A%2F%2Fargos.neolisgroup.com%2Fapi%2Fhealth&label=servicio&up_message=en%20l%C3%ADnea&down_message=ca%C3%ADdo)](https://argos.neolisgroup.com)
@@ -36,6 +36,7 @@ Conéctate a tus servidores con un clic, sin copiar credenciales. Para personas 
 - [Características](#características)
 - [Descargar](#descargar)
 - [Instalación](#instalación)
+- [Extensión de navegador](#extensión-de-navegador)
 - [Cómo funciona el cifrado](#cómo-funciona-el-cifrado)
 - [Planes](#planes)
 - [Preguntas frecuentes](#preguntas-frecuentes)
@@ -45,9 +46,9 @@ Conéctate a tus servidores con un clic, sin copiar credenciales. Para personas 
 
 **Argos** es un gestor de contraseñas y accesos para personas y empresas desarrollado por [Neolis](https://argos.neolisgroup.com). Funciona con un modelo **zero-knowledge**: tus datos se cifran en tu dispositivo antes de salir, por lo que ni Neolis ni nadie con acceso al servidor puede leerlos.
 
-Además de contraseñas, Argos administra los accesos técnicos de un equipo: **llaves SSH, servidores y, próximamente, perfiles VPN**. La app de escritorio incluye una **terminal SSH integrada** que inicia sesión en tus servidores directamente desde la bóveda.
+Además de contraseñas, Argos administra los accesos técnicos de un equipo: **llaves SSH, servidores y perfiles VPN**. La app de escritorio incluye una **terminal SSH integrada** que inicia sesión en tus servidores directamente desde la bóveda.
 
-Este repositorio publica los **instaladores oficiales de la app de escritorio** para Windows, macOS y Linux.
+Este repositorio publica los **instaladores oficiales de la app de escritorio** para Windows, macOS y Linux y la **extensión de navegador** para Chrome, Edge, Brave y Opera.
 
 ## Características
 
@@ -63,21 +64,27 @@ Este repositorio publica los **instaladores oficiales de la app de escritorio** 
 - **Huella del host fijada** (TOFU): si la llave del servidor cambia, Argos bloquea la conexión antes de enviar credenciales.
 - Rol de **solo uso**: un colaborador puede conectarse a un servidor sin ver nunca la contraseña.
 
+### VPN
+- Guarda perfiles **OpenVPN**, **WireGuard**, **Cisco AnyConnect / Secure Client** y **FortiClient** cifrados en la bóveda y compártelos con tu equipo.
+- **Conectar con un clic** desde la app de escritorio: Argos entrega el perfil y las credenciales al cliente oficial que ya tienes instalado.
+- AnyConnect conecta completo; en Linux también OpenVPN y WireGuard vía NetworkManager. En los demás casos Argos abre el cliente y copia la contraseña con borrado automático.
+
 ### Trabajo en equipo
 - **Colecciones compartidas** con roles: solo autocompletar, ver, editar y administrar.
 - Equipos, **accesos temporales** y **auditoría** de quién vio o copió cada secreto.
 - **Rotación al dar de baja**: Argos lista qué contraseñas cambiar cuando alguien deja la empresa.
 - **Envíos cifrados**: comparte un secreto con un enlace que caduca, sin mandarlo por correo o chat.
-- Políticas de seguridad por organización y marca propia.
+- Políticas de seguridad por organización.
+- **Correos con tu marca** (planes de pago): tu logo, colores, sitio y correo de soporte en invitaciones y envíos.
 
 ### Donde lo necesites
 - App de escritorio para **Windows, macOS y Linux**.
 - [Aplicación web](https://argos.neolisgroup.com/app) desde cualquier navegador.
-- [Extensión](https://argos.neolisgroup.com/extension) para **Chrome, Edge y Firefox** con autocompletado.
+- [Extensión](#extensión-de-navegador) para **Chrome, Edge, Brave, Opera y Firefox** con autocompletado.
 - Nube de Neolis o **instalación en tus propios servidores**.
 
 ### Próximamente
-- Perfiles **VPN**: OpenVPN, WireGuard, Cisco AnyConnect y FortiClient.
+- Conexión VPN directa desde Argos, sin cliente externo.
 - Agente SSH con aprobación por uso.
 - Desbloqueo con biometría del sistema y actualización automática.
 
@@ -121,6 +128,25 @@ chmod +x Argos_*.AppImage
 sudo apt install ./Argos_*_amd64.deb
 ```
 
+## Extensión de navegador
+
+Autocompleta tus contraseñas y guarda las nuevas al iniciar sesión. Se descarga desde **[Releases](https://github.com/abel-olguin/argos/releases?q=extension&expanded=true)** (busca las versiones `extension-v…`).
+
+| Navegador | Archivo |
+|---|---|
+| **Chrome, Edge, Brave, Opera** | `Argos_extension_x.y.z_chromium.zip` |
+| **Firefox 128+** | Próximamente en Firefox Add-ons |
+
+**Instalación en Chrome / Edge / Brave:**
+
+1. Descomprime el `.zip` en una carpeta que no vayas a borrar.
+2. Abre `chrome://extensions` (en Edge, `edge://extensions`) y activa el **Modo de desarrollador**.
+3. Pulsa **Cargar descomprimida** y elige la carpeta.
+4. Fija el ícono de Argos en la barra e inicia sesión con tu cuenta.
+
+> [!NOTE]
+> Cada release incluye `SHA256SUMS.txt` para verificar que el archivo no fue alterado. Para actualizar, reemplaza el contenido de la carpeta y pulsa **Actualizar** en la página de extensiones.
+
 ## Cómo funciona el cifrado
 
 | Componente | Detalle |
@@ -137,8 +163,8 @@ Detalles completos, controles de acceso y modelo de amenazas en **[argos.neolisg
 | Plan | Precio | Para quién |
 |---|---|---|
 | **Gratis** | $0 | Uso personal básico |
-| **Personal** | $49 MXN/mes, IVA incluido | Llaves y servidores SSH, envíos cifrados ampliados |
-| **Empresa** | $109 MXN por usuario al mes + IVA | Equipos, políticas, auditoría y marca propia |
+| **Personal** | $49 MXN/mes, IVA incluido | Llaves y servidores SSH, envíos cifrados ampliados y correos con tu marca |
+| **Empresa** | $109 MXN por usuario al mes + IVA | Todo lo de Personal más equipos, políticas y auditoría |
 
 Consulta el detalle actualizado en **[argos.neolisgroup.com/precios](https://argos.neolisgroup.com/precios)**.
 
